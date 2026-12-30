@@ -1,0 +1,40 @@
+الإشعارات القانونية — انسخها
+
+يستخدم هذا التطبيق المكونات التالية، وتبقى حقوقها لأصحابها:
+
+1) Tesseract OCR (محرك استخراج النص)
+   Copyright (C) 2007 Google Inc. and contributors.
+   مرخّص بموجب Apache License 2.0.
+
+2) بيانات اللغات ara.traineddata (tessdata_best) و eng.traineddata
+   (tessdata_fast) من مشروع tesseract-ocr.
+   مرخّصة بموجب Apache License 2.0.
+
+3) Tesseract4Android 4.9.0 (واجهة أندرويد لمحرك Tesseract،
+   وتشمل Leptonica و libjpeg و libpng).
+   Copyright 2019 Adaptech s.r.o., Robert Pösel.
+   مرخّصة بموجب Apache License 2.0.
+
+4) Google ML Kit — Translate (الترجمة على الجهاز وحزم اللغات).
+   يخضع لشروط خدمة ML Kit من Google:
+   https://developers.google.com/ml-kit/terms
+   حزم اللغات تنزّل من Google فقط عندما يضغط المستخدم زر التنزيل.
+
+5) مكتبات AndroidX وخدمات Google Play وDataTransport وFirebase
+   Components وOkHttp وOkio — مرخّصة بموجب Apache License 2.0
+   (OkHttp/Okio: Square, Inc.).
+
+نص رخصة Apache 2.0 الكامل:
+http://www.apache.org/licenses/LICENSE-2.0
+
+6) MyMemory (خدمة ترجمة بالإنترنت اختيارية، api.mymemory.translated.net).
+   تُستخدم فقط عندما يضغط المستخدم بنفسه «ترجمة الآن بالإنترنت» لأن حزمة
+   لغة غير منزّلة، ويُرسل النص وحده دون أي صورة أو لقطة شاشة.
+   تخضع لشروط خدمة MyMemory وحدود استخدامها:
+   https://mymemory.translated.net/doc/usagelimits.php
+
+٧) أيقونات التواصل الاجتماعية من Simple Icons (CC0-1.0)؛ العلامات لأصحابها.
+
+ملاحظة خصوصية: استخراج النص يعمل على الجهاز دائمًا ولا تخرج أي صورة
+من الجوال. الترجمة أوفلاين بحزم اللغات دون أي اتصال. الإنترنت يُستخدم
+لتنزيل حزم اللغات بطلبك، أو لترجمة نص بالإنترنت فقط بضغطتك الصريحة.

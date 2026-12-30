@@ -1,0 +1,34 @@
+Ensakhha — third-party notices
+==============================
+
+The app code is MIT-licensed (LICENSE). The binary components below
+are NOT stored in this repository; fetch-deps.sh downloads them at
+build time from the official sources shown, verifying the pinned
+SHA-256 in that script. Their licenses/terms remain with their owners
+and these notices must stay with any build.
+
+Apache-2.0 components (full text: licenses/Apache-2.0.txt):
+- Tesseract OCR engine + Tesseract4Android 4.9.0 (includes Leptonica,
+  libjpeg, libpng). Copyright 2019 Adaptech s.r.o., Robert Pösel;
+  Tesseract Copyright 2007 Google Inc. and contributors.
+  https://jitpack.io/cz/adaptech/tesseract4android/
+- Arabic traineddata (tessdata_best), English traineddata
+  (tessdata_fast) — tesseract-ocr project.
+- AndroidX (core, lifecycle, collection, annotation,
+  versionedparcelable, arch-core, concurrent-futures), OkHttp 3.0.0
+  and Okio 1.6.0 (Square, Inc.), javax.inject, listenablefuture.
+  https://dl.google.com/dl/android/maven2/ and Maven Central.
+
+Google components under Google's terms (NOT covered by this app's
+MIT license; building/distributing requires complying with them):
+- Google ML Kit Translate 17.0.3 + ML Kit common 18.11.0 —
+  https://developers.google.com/ml-kit/terms
+  Language packs download from Google only when the user taps.
+- Google Play services base/basement/tasks, DataTransport,
+  Firebase Components/encoders/annotations.
+
+- Social brand icons — Simple Icons, CC0-1.0. The brands and names
+  belong to their owners; no ownership or affiliation is claimed.
+- Optional online text translation uses the MyMemory service only on
+  the user's explicit tap (text only, never images):
+  https://mymemory.translated.net/doc/usagelimits.php
